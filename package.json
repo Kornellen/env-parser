@@ -1,0 +1,24 @@
+{
+  "name": "dotenvfileparser",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "buid": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/colors": "^1.1.3",
+    "@types/node": "^25.0.3",
+    "@types/table": "^6.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "colors": "^1.4.0",
+    "table": "^6.9.0"
+  }
+}
